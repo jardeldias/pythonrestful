@@ -1,10 +1,38 @@
-# Desenvolvedor de Software | API REST de Gestão de Alunos
+# API REST de Gestão de Alunos
 
-## O Desafio
-Movido pela minha paixão em como as aplicações web se comunicam e trafegam dados em ecossistemas complexos, decidi ir além da análise de dados acadêmica. O desafio era criar um sistema de gestão escolar focado estritamente no ecossistema de backend, onde a clareza na troca de dados era o ponto crítico.
+API REST em Python e Flask para cadastrar, consultar, atualizar e remover alunos, com validação e serialização de dados via Marshmallow.
 
-## A Solução
-Adotei uma abordagem para estruturar uma API REST utilizando Python e Flask. Para garantir que a comunicação ocorresse de forma limpa através de JSON, integrei o Marshmallow, isolando a camada de validação e serialização de dados. Dediquei o processo a aplicar padrões de Clean Code, organizando o fluxo desde a requisição até a persistência simulada em banco de dados, garantindo que cada componente tivesse uma responsabilidade única.
+## Tecnologias
+Python, Flask, Marshmallow, Git
 
-## O Resultado
-Uma aplicação backend funcional, modular e perfeitamente legível. Essa experiência consolidou minha transição lógica para o desenvolvimento web e fundamentou minha base técnica, preparando-me diretamente para o meu próximo objetivo: a especialização em arquitetura de microsserviços com Java e Spring Boot.
+## Estrutura do projeto
+[liste as pastas e arquivos principais, ex.: app.py, schemas.py, routes/]
+
+## Como executar
+1. Clone o repositório: `git clone https://github.com/jardeldias/pythonrestful`
+2. Crie e ative um ambiente virtual: `python -m venv venv`
+3. Instale as dependências: `pip install -r requirements.txt`
+4. Inicie a API: `[comando que você usa]`
+
+## Endpoints
+| Método | Rota | Descrição |
+| --- | --- | --- |
+| GET | [/alunos] | Lista os alunos |
+| POST | [/alunos] | Cria um aluno |
+| [...] | [...] | [...] |
+
+## Exemplo
+Requisição: `POST [/alunos]`
+{ "nome": "[...]", ... }
+
+Resposta: `201 Created`
+{ ... }
+
+## Decisões de projeto
+- Validação e serialização isoladas em Marshmallow, separadas das rotas.
+- Clean Code e responsabilidade única por componente.
+- Dados mantidos em [memória/estrutura simulada], sem banco real.
+
+## Próximos passos
+- Persistência em banco de dados (SQL)
+- Testes automatizados
